@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@media (pointer: fine) {
+  body, a, button { cursor: none; }
+}
+
+html { scroll-behavior: smooth; }
+body { background-color: #04060a; }
+
+::selection { background: #39ff8855; color: #fff; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #04060a; }
+::-webkit-scrollbar-thumb { background: #1c2531; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #2a3544; }
+
+.bg-grid {
+  background-image: linear-gradient(rgba(34,211,238,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34,211,238,0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: center;
+}
+
+.text-muted { color: #8b97a8; }
+.scroll-mt-20 { scroll-margin-top: 5rem; }
