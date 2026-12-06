@@ -41,7 +41,7 @@ export default function MatrixOverlay({ onDone }: { onDone: () => void }) {
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-[95] flex items-center justify-center">
       <canvas ref={canvasRef} className="absolute inset-0" />
       <motion.div initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ delay: 0.3 }} className="relative font-mono text-primary text-xl sm:text-3xl bg-background/70 px-6 py-3 rounded-lg border border-primary/40 text-center">
-        ACCESS GRANTED — root shell unlocked
+        ACCESS GRANTED: root shell unlocked
       </motion.div>
     </motion.div>
   );
