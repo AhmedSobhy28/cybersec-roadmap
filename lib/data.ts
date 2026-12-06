@@ -18,7 +18,7 @@ const why = (text: string): Group => ({ heading: 'Why It Matters', icon: '💡',
 
 export const foundationData: FoundationData = {
   intro:
-    'Cyber Security is the practice of protecting systems, networks, applications, and data from digital attacks, unauthorized access, and damage — ensuring the confidentiality, integrity, and availability of information.',
+    'Cyber Security is the practice of protecting systems, networks, applications, and data from digital attacks, unauthorized access, and damage, ensuring the confidentiality, integrity, and availability of information.',
   protects: {
     heading: 'What Security Protects',
     items: [
@@ -54,7 +54,7 @@ export const foundationData: FoundationData = {
   ],
   opportunity: {
     text:
-      'Cyber Security is one of the fastest-growing and most in-demand fields in tech. Skilled professionals can work as analysts, penetration testers, consultants, or build their own security firm — with salaries and demand rising every year.',
+      'Cyber Security is one of the fastest-growing and most in-demand fields in tech. Skilled professionals can work as analysts, penetration testers, consultants, or build their own security firm, with salaries and demand rising every year.',
     paths: [
       { icon: '🧑‍💻', title: 'SOC Analyst' },
       { icon: '🎯', title: 'Penetration Tester' },
@@ -96,7 +96,7 @@ const basePhases: Phase[] = [
     number: '02',
     title: 'Security Fundamentals & Threats',
     weeksRange: 'Weeks 5–8',
-    intro: 'With the technical base in place, it\u2019s time to understand the threat landscape — how attackers think, what they target, and the principles that guide every security decision.',
+    intro: 'With the technical base in place, it\u2019s time to understand the threat landscape: how attackers think, what they target, and the principles that guide every security decision.',
     weeks: [
       { id: 'p2w1', label: 'Week 5', title: 'CIA Triad & Security Principles', groups: [
         learn(['Confidentiality, Integrity, Availability', 'Risk, threat, vulnerability, and exploit', 'Defense in depth & least privilege']),
@@ -121,7 +121,7 @@ const basePhases: Phase[] = [
     number: '03',
     title: 'Offensive Security (Ethical Hacking)',
     weeksRange: 'Weeks 9–13',
-    intro: 'Now you go on the attack — legally. This phase teaches the mindset and toolkit of a penetration tester, from reconnaissance to exploitation and reporting.',
+    intro: 'Now you go on the attack, legally. This phase teaches the mindset and toolkit of a penetration tester, from reconnaissance to exploitation and reporting.',
     weeks: [
       { id: 'p3w1', label: 'Week 9', title: 'Recon & Footprinting', groups: [
         learn(['Passive vs active reconnaissance', 'OSINT techniques and tools (theHarvester, Shodan)', 'Scanning with Nmap']),
@@ -229,7 +229,7 @@ const basePhases: Phase[] = [
     number: '07',
     title: 'Get Hired & Build Career',
     weeksRange: 'Weeks 27–30',
-    intro: 'The final phase: acquire your first role and build long-term momentum. This is where preparation meets opportunity — resume, network, and interview skills.',
+    intro: 'The final phase: acquire your first role and build long-term momentum. This is where preparation meets opportunity: resume, network, and interview skills.',
     weeks: [
       { id: 'p7w1', label: 'Week 27', title: 'Resume & Portfolio', groups: [
         learn(['Writing a security-focused resume', 'Building a GitHub & writeup portfolio', 'Creating a LinkedIn that attracts recruiters']),
@@ -276,7 +276,7 @@ const trustedResources = {
   mitreAttack: resource('ATT&CK knowledge base', 'MITRE', 'https://attack.mitre.org/'),
   splunkDocs: resource('Splunk Search Manual', 'Splunk Docs', 'https://docs.splunk.com/Documentation/Splunk/latest/Search/GetstartedwithSearch'),
   wazuhDocs: resource('Wazuh documentation', 'Wazuh', 'https://documentation.wazuh.com/current/index.html'),
-  cisaIr: resource('Incident response resources', 'CISA', 'https://www.cisa.gov/resources-tools/resources/incident-response'),
+  cisaIr: resource('Incident response resources', 'CISA', 'https://www.cisa.gov/topics/cyber-threats-and-response/incident-response'),
   pythonDocs: resource('Python tutorial', 'Python Docs', 'https://docs.python.org/3/tutorial/'),
   awsShared: resource('Shared Responsibility Model', 'AWS', 'https://aws.amazon.com/compliance/shared-responsibility-model/'),
   azureSecurity: resource('Azure security documentation', 'Microsoft Learn', 'https://learn.microsoft.com/en-us/azure/security/'),
