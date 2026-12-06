@@ -1,8 +1,12 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+/* The dot is decoration. Hiding the real pointer is only safe once the dot is
+   actually on screen, so the component adds body.has-custom-cursor itself. */
 @media (pointer: fine) {
-  body, a, button { cursor: none; }
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button { cursor: none; }
 }
 
 html { scroll-behavior: smooth; }

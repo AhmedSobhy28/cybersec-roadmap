@@ -11,14 +11,21 @@ export default function CustomCursor() {
   const springY = useSpring(y, { damping: 30, stiffness: 400 });
 
   useEffect(() => {
+    // No custom pointer on touch screens, and none when the visitor asked for
+    // reduced motion. Either way the normal cursor stays visible.
     if (window.matchMedia('(pointer: coarse)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     setVisible(true);
+    document.body.classList.add('has-custom-cursor');
     function move(e: MouseEvent) {
       x.set(e.clientX); y.set(e.clientY);
       setHovering(!!(e.target as HTMLElement).closest('a,button,[data-cursor-hover]'));
     }
     window.addEventListener('mousemove', move);
-    return () => window.removeEventListener('mousemove', move);
+    return () => {
+      window.removeEventListener('mousemove', move);
+      document.body.classList.remove('has-custom-cursor');
+    };
   }, [x, y]);
 
   if (!visible) return null;
