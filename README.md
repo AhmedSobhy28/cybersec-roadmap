@@ -29,6 +29,8 @@ npm run build    # production build
 
 All the roadmap content lives in `lib/data.ts`; components are in `components/`.
 
+The live site is deployed on Vercel from the `main` branch.
+
 ## Notes
 
 - The roadmap is a plan I follow and share, not professional career advice. Check each resource yourself.
