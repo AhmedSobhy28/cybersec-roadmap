@@ -150,7 +150,7 @@ const basePhases: Phase[] = [
     number: '04',
     title: 'Defensive Security & Blue Team',
     weeksRange: 'Weeks 14–17',
-    intro: 'Attackers get the headlines, but defenders keep the lights on. This phase covers detection, monitoring, and incident response — the daily work of a SOC.',
+    intro: 'Attackers get the headlines, but defenders keep the lights on. This phase covers detection, monitoring, and incident response, the daily work of a SOC.',
     weeks: [
       { id: 'p4w1', label: 'Week 14', title: 'Security Monitoring & SIEM', groups: [
         learn(['SIEM fundamentals (Splunk, ELK, Wazuh)', 'Log analysis and correlation rules', 'Setting up alerts for suspicious activity']),
